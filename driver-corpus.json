@@ -1,0 +1,392 @@
+[
+  {
+    "url": "https://3dfxarchive.com/downloads/voodoo5-10001.zip",
+    "index": "https://3dfxarchive.com/vsa100.htm",
+    "description": "16 May 2000 3dfx Voodoo5 V1.00.01 12372k ZIP",
+    "file": "archives\\voodoo5-10001.zip",
+    "size": 12371823,
+    "sha256": "a900ae2dabf7c65bab3b3c45bc08c88ac020ca534e79fe43c5534cdaf52a7f00",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://3dfxarchive.com/downloads/voodoo45-10100.zip",
+    "index": "https://3dfxarchive.com/vsa100.htm",
+    "description": "17 Jul 2000 3dfx Voodoo4/5 V1.01.00 9413k ZIP",
+    "file": "archives\\voodoo45-10100.zip",
+    "size": 9413271,
+    "sha256": "e89a57f0af821e25baa000fe6ae6642c1969db78883752a1d54ffb4a6e5d6823",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://3dfxarchive.com/downloads/voodoo45-10103b.zip",
+    "index": "https://3dfxarchive.com/vsa100.htm",
+    "description": "22 Aug 2000 3dfx Voodoo4/5 V1.01.03b 9428k ZIP Beta Release",
+    "file": "archives\\voodoo45-10103b.zip",
+    "size": 9427933,
+    "sha256": "4d070b91a12908d314845cbc8032e8d8431ce3a80e30b435524e1c92296838b3",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://3dfxarchive.com/downloads/voodoo45-10300.zip",
+    "index": "https://3dfxarchive.com/vsa100.htm",
+    "description": "12 Sep 2000 3dfx Voodoo4/5 V1.03.00 8674k ZIP WHQL Certified",
+    "file": "archives\\voodoo45-10300.zip",
+    "size": 8674089,
+    "sha256": "d12d550895ecf68537e45015b81b38a81ef7ccc93f06a3b93a2991da4ce17a45",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://3dfxarchive.com/downloads/voodoo45-10400.zip",
+    "index": "https://3dfxarchive.com/vsa100.htm",
+    "description": "09 Nov 2000 3dfx Voodoo4/5 V1.04.00 8728k ZIP Latest Final Version , WHQL Certified",
+    "file": "archives\\voodoo45-10400.zip",
+    "size": 8727641,
+    "sha256": "4cebb895e29eebe435a75e9a642e7d7a3a022a48ababb2efef9e5cd9e92c2ca8",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://3dfxarchive.com/downloads/voodoo45-10401b.zip",
+    "index": "https://3dfxarchive.com/vsa100.htm",
+    "description": "21 Nov 2000 3dfx Voodoo4/5 V1.04.01b 8759k ZIP Beta Release",
+    "file": "archives\\voodoo45-10401b.zip",
+    "size": 8759399,
+    "sha256": "95a1b37f73adf2f2894a9bb0239d2ee1d072361dbc4306342564f65866975d6d",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://3dfxarchive.com/downloads/via-voodoo5-w9x.zip",
+    "index": "https://3dfxarchive.com/vsa100.htm",
+    "description": "18 Oct 2000 VIA optimized Voodoo5 Win9x Driver 2409k ZIP Supposedly optimized for VIA Chipsets For use with Voodoo5 , Contains NO 3dfx Tools Source : MIA",
+    "file": "archives\\via-voodoo5-w9x.zip",
+    "size": 2408531,
+    "sha256": "289f3ed0e2b0f6b8654c19ff894474b1ec4bf3756bf223e1edc549ce9330f531",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://3dfxarchive.com/downloads/voodoo5-6000-10200b.zip",
+    "index": "https://3dfxarchive.com/vsa100.htm",
+    "description": "29 Jan 2001 Voodoo5 6000 Win9x Beta Driver (V1.02.00b) 2288k ZIP Supposedly a 3dfx Voodoo5 6000 Driver For use with Voodoo5, Contains NO 3dfx Tools Source : MIA",
+    "file": "archives\\voodoo5-6000-10200b.zip",
+    "size": 2288447,
+    "sha256": "fdbcab15ec0e61492566c8a7db8cbbd19503c4e15fe3911075933ebd250328fc",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://3dfxarchive.com/downloads/x3dfx-voodoo45-win9x-10700b.zip",
+    "index": "https://3dfxarchive.com/vsa100.htm",
+    "description": "31 Jan 2001 x3dfx Voodoo4/5 Win9x V1.07.00b Beta Driver 2202k ZIP x3dfx Team Voodoo4/5 D river, Beta Release Contains NO 3dfx Tools",
+    "file": "archives\\x3dfx-voodoo45-win9x-10700b.zip",
+    "size": 2201834,
+    "sha256": "dad26053b6ca3fb9e51597148fcc4607977b41d61fdf8cfaf6878fe06f65f25e",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://3dfxarchive.com/downloads/omegadrive-voodoo345-win9x-102.zip",
+    "index": "https://3dfxarchive.com/vsa100.htm",
+    "description": "04 Feb 2001 Omegadrive V1.02 Win9x Driver 1909k ZIP OmegaDrive's V1.02 Release for Voodoo3/4/5 Contains NO 3dfx Tools",
+    "file": "archives\\omegadrive-voodoo345-win9x-102.zip",
+    "size": 1909285,
+    "sha256": "fca516565175cbb8129537bbe4869a05c83e5f1617b6ddb02a3c736305b31e6f",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://3dfxarchive.com/downloads/x3dfx-voodoo45-win9x-10700.zip",
+    "index": "https://3dfxarchive.com/vsa100.htm",
+    "description": "13 Feb 2001 x3dfx Voodoo4/5 Win9x V1.07.00 2215k ZIP x3dfx Team Voodoo4/5 D river Contains NO 3dfx Tools",
+    "file": "archives\\x3dfx-voodoo45-win9x-10700.zip",
+    "size": 2215117,
+    "sha256": "443566ff39564cc671c32d50a59acbd97a32f650b5a05487d1186875d03e31ac",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://3dfxarchive.com/downloads/whitetigerx7-voodoo45-10702.zip",
+    "index": "https://3dfxarchive.com/vsa100.htm",
+    "description": "03 May 2001 WhitetigerX7 Voodoo4/5 Win9x Driver (based on Iceman's V1.07.02) 2362k ZIP WhitetigerX7's Voodoo4/5 Driver Contains NO 3dfx Tools",
+    "file": "archives\\whitetigerx7-voodoo45-10702.zip",
+    "size": 2361663,
+    "sha256": "a5af8263a18cd1a53267b6142f34b518c5320204d48e6c05bd04d32e34d703e4",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://3dfxarchive.com/downloads/jofshvoodoo45.zip",
+    "index": "https://3dfxarchive.com/vsa100.htm",
+    "description": "09 Jul 2001 Jofsh Voodoo4/5 Win9x Driver (based on 3dfx V1.04.01 beta) 2294k ZIP Jofsh's modified Voodoo4/5 D river Based and enhanced upon 3dfx 1.04.01 Beta Release Contains NO 3dfx Tools",
+    "file": "archives\\jofshvoodoo45.zip",
+    "size": 2294031,
+    "sha256": "6e02051fbb12b1409da0909853cdeb67f67aaa04ac7dd4849b13e6d4ee9c3866",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://3dfxarchive.com/downloads/omegadrive-voodoo345-win9x-103.zip",
+    "index": "https://3dfxarchive.com/vsa100.htm",
+    "description": "16 Jul 2001 Omegadrive V1.03 Win9x Driver 8093k ZIP Omegadrive's Voodoo3/4/5 D river Source : www.omegadrivers.net",
+    "file": "archives\\omegadrive-voodoo345-win9x-103.zip",
+    "size": 8093064,
+    "sha256": "e6a4d043ef3d0657ac8b37d7c8a0be8ba979e78d051be06ea54d90e00508227f",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://3dfxarchive.com/downloads/amigamerlin103.zip",
+    "index": "https://3dfxarchive.com/vsa100.htm",
+    "description": "20 Aug 2001 AmigaMerlin V1.03 Win9x Driver 2454k ZIP Amigamerlin's Voodoo3/4/5 Win9x D river Based and enhanced upon Omegadrive 1.03 Release. Contains NO 3dfx Tools",
+    "file": "archives\\amigamerlin103.zip",
+    "size": 2454232,
+    "sha256": "9f9eded7f6b3026a94951dfd7fe533174231a40854bc0d8e393e32944b11614d",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://3dfxarchive.com/downloads/x3dfx-voodoo5-10800b.zip",
+    "index": "https://3dfxarchive.com/vsa100.htm",
+    "description": "21 Aug 2001 x3dfx Voodoo4/5 Win9x V1.08.00b Beta Driver (Based on Iceman's V1.07.02) 3637k ZIP x3dfx Team Voodoo4/5 D river, Beta Release Contains NO 3dfx Tools",
+    "file": "archives\\x3dfx-voodoo5-10800b.zip",
+    "size": 3636631,
+    "sha256": "4411746f7448ab09b1d4ba0ab3157f9a2a05c61b0ce9036c5186fa37e2afc1b5",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://3dfxarchive.com/downloads/amigamerlin104update.zip",
+    "index": "https://3dfxarchive.com/vsa100.htm",
+    "description": "26 Aug 2001 AmigaMerlin V1.04 Win9x Update (Updated Install Files for V1.03) 12k ZIP Requires and updates above V1.03 to V1.04 For use with Voodoo3/4/5",
+    "file": "archives\\amigamerlin104update.zip",
+    "size": 11958,
+    "sha256": "b4c5acb9eab740a79b1bdacc4ad49c8386fe1efc8553997d002960823a180f05",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://3dfxarchive.com/downloads/x3dfx-voodoo5-10802b.zip",
+    "index": "https://3dfxarchive.com/vsa100.htm",
+    "description": "31 Aug 2001 x3dfx Voodoo4/5 Win9x V1.08.02b Beta Driver 8781k ZIP x3dfx Team Voodoo4/5 Win9x D river, Beta Release",
+    "file": "archives\\x3dfx-voodoo5-10802b.zip",
+    "size": 8781491,
+    "sha256": "ea71c33c0eb1b79aebb413ece2e76a38eb594271d0fcf9042371a18a7bfbfa19",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://3dfxarchive.com/downloads/x3dfx-voodoo45-win9x-10803b.zip",
+    "index": "https://3dfxarchive.com/vsa100.htm",
+    "description": "13 Sep 2001 x3dfx Voodoo4/5 Win9x V1.08.03b Beta Driver 8953k ZIP x3dfx Team Voodoo4/5 D river, Beta Release",
+    "file": "archives\\x3dfx-voodoo45-win9x-10803b.zip",
+    "size": 8952500,
+    "sha256": "6b7a2bf691230218632c30d518e6205ee8167c1f46f1f92a36c64e8521794360",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://3dfxarchive.com/downloads/amigamerlin105.zip",
+    "index": "https://3dfxarchive.com/vsa100.htm",
+    "description": "23 Sep 2001 AmigaMerlin V1.05 Win9x Driver 1906k ZIP Amigamerlin's Voodoo3/4/5 D river Contains NO 3dfx Tools",
+    "file": "archives\\amigamerlin105.zip",
+    "size": 1906481,
+    "sha256": "aa4cad1277de8502155c7d7bc1bb20bdfb4d42edc7d05e60fb21102ffd994843",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://3dfxarchive.com/downloads/x3dfx-voodoo45-win9x-10804b.zip",
+    "index": "https://3dfxarchive.com/vsa100.htm",
+    "description": "18 Nov 2001 x3dfx Voodoo4/5 Win9x V1.08.04b Beta Driver 9035k ZIP x3dfx Team Voodoo4/5 D river, Beta Release and Source : MIA",
+    "file": "archives\\x3dfx-voodoo45-win9x-10804b.zip",
+    "size": 9035193,
+    "sha256": "cd7cc0e0db45c7b6d7b386a9921b04de0b4a2c9f0ac8a6c3cca9245b60e77eb8",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://3dfxarchive.com/downloads/NuDriver5.zip",
+    "index": "https://3dfxarchive.com/vsa100.htm",
+    "description": "09 Dec 2001 NuAngel NuDriver5 series (for Voodoo4/5/6) 2227k ZIP NuAngel's NuDriver5, Contains NO 3dfx Tools Source : MIA",
+    "file": "archives\\NuDriver5.zip",
+    "size": 2227331,
+    "sha256": "9379a6c2afa0149ad7fd2629d8e5d28cc5028950331ef9dbc3a916f4979c5f16",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://3dfxarchive.com/downloads/amigamerlin-106.zip",
+    "index": "https://3dfxarchive.com/vsa100.htm",
+    "description": "20 Jan 2002 AmigaMerlin V1.06 Win9x Driver 8925k ZIP Amigamerlin's Voodoo3/4/5 D river Additional performance features, OpenGL Update",
+    "file": "archives\\amigamerlin-106.zip",
+    "size": 8925346,
+    "sha256": "8c99b3d7dd4bdd64c0b551cadf3fc0a58a0c7db6dcd091c74cb22a261abb84b5",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://3dfxarchive.com/downloads/amigamerlin-20-win9x.zip",
+    "index": "https://3dfxarchive.com/vsa100.htm",
+    "description": "25 Aug 2002 AmigaMerlin V2.0 Win9x Driver 8893k ZIP Amigamerlin's Voodoo3/4/5 D river Additional tweaks and Glide Updated",
+    "file": "archives\\amigamerlin-20-win9x.zip",
+    "size": 8893038,
+    "sha256": "515a78f4278aae318e8eb2c556990c870f33f70fc88859cff30f4894ce5838f5",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://3dfxarchive.com/downloads/amigamerlin-win9x-25b.zip",
+    "index": "https://3dfxarchive.com/vsa100.htm",
+    "description": "10 Oct 2002 AmigaMerlin V2.5 Win9x Driver 8011k ZIP Amigamerlin's Voodoo3/4/5 D river incl. minor Bugfixes, increased UT2003 compatibility",
+    "file": "archives\\amigamerlin-win9x-25b.zip",
+    "size": 8011418,
+    "sha256": "57c48792feb569cd1ba6ec54426c8f4946eebac16babfb4affa077915e69a125",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://3dfxarchive.com/downloads/mikepedo11.zip",
+    "index": "https://3dfxarchive.com/vsa100.htm",
+    "description": "29 Oct 2002 Mikepedo 1.1 Win9x Driver 8361k ZIP Mikepedo's Voodoo3/4/5 D river contains Glide update, OpenGL 1.3 Emulator 512x512 Textures capable on Voodoo3 Source : www.3dfxzone.it",
+    "file": "archives\\mikepedo11.zip",
+    "size": 8360963,
+    "sha256": "72e4c28d4426e7312fa94ef8dcf8925df363bf086bbdf690dcbbd1c030fb97be",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://3dfxarchive.com/downloads/vs-w9x-1.09.00-beta7.zip",
+    "index": "https://3dfxarchive.com/vsa100.htm",
+    "description": "18 Nov 2002 3dHQ V1.09.00 Beta7 2697k ZIP 3dHQ's Voodoo4/5 Driver, Beta7 release",
+    "file": "archives\\vs-w9x-1.09.00-beta7.zip",
+    "size": 2696915,
+    "sha256": "b11c569a7249e29debd88fb7ff984fbc08555bcf2d4da1def24b3ce68883e8bc",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://3dfxarchive.com/downloads/amigamerlin-win9x-29.zip",
+    "index": "https://3dfxarchive.com/vsa100.htm",
+    "description": "28 Dec 2002 AmigaMerlin V2.9 Win9x Driver -= Latest Release =- 8798k ZIP Amigamerlin's latest Voodoo3/4/5 D river for Win9x updated Package Source : www.3dfxzone.it",
+    "file": "archives\\amigamerlin-win9x-29.zip",
+    "size": 8797584,
+    "sha256": "ade7c32bfbf830ec91016934bc25040ef0ed01b202ecf7833005ac1048080fb8",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://3dfxarchive.com/downloads/vs-w9x-1.09-beta9.zip",
+    "index": "https://3dfxarchive.com/vsa100.htm",
+    "description": "10 Feb 2003 3dHQ V1.09.00 Beta9 2743k ZIP 3dHQ's Voodoo4/5 Driver, Beta9 release",
+    "file": "archives\\vs-w9x-1.09-beta9.zip",
+    "size": 2742655,
+    "sha256": "8cd5411b5dc617fb0e60318dc99649c3d9f83deedc48486cc125e3dce7083c18",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://3dfxarchive.com/downloads/vs-w9x-1.09-beta10.zip",
+    "index": "https://3dfxarchive.com/vsa100.htm",
+    "description": "13 Feb 2003 3dHQ V1.09.00 Beta10 2743k ZIP 3dHQ's Voodoo4/5 Driver, Beta10 release Source : MIA",
+    "file": "archives\\vs-w9x-1.09-beta10.zip",
+    "size": 2742555,
+    "sha256": "8b6691ce1f1cb2544d2672ccef56133a31f6ec44929314a1334b18a952028e71",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://3dfxarchive.com/downloads/Raziel-Evolution-09-v45_w9x-full.zip",
+    "index": "https://3dfxarchive.com/vsa100.htm",
+    "description": "23 May 2004 Raziel64 Evolution V0.9 Driver 9320k ZIP Raziel64's Voodoo4/5 D river for Win9x Contains latest Glide and GxpOGL cores",
+    "file": "archives\\Raziel-Evolution-09-v45_w9x-full.zip",
+    "size": 9320420,
+    "sha256": "693b763b85170fa16df4be3171afc84d812b651050ad437e97295a6fc2f25cfd",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://3dfxarchive.com/downloads/Raziel-Evolution-1.00.00-beta_v45_w9x.zip",
+    "index": "https://3dfxarchive.com/vsa100.htm",
+    "description": "29 May 2004 Raziel64 Evolution Driver Expert Edition V1.00.00 Beta 9591k ZIP Raziel64's Voodoo4/5 D river for Win9x Additional performance features and tweaks",
+    "file": "archives\\Raziel-Evolution-1.00.00-beta_v45_w9x.zip",
+    "size": 9591284,
+    "sha256": "8d0bc4a5ee18d7063e589cb7658a0b20e80bccacc347d399e828fc00343725b3",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://3dfxarchive.com/downloads/Raziel-Evolution_1.00.09_v45_w9x.zip",
+    "index": "https://3dfxarchive.com/vsa100.htm",
+    "description": "12 Jul 2004 Raziel64 Evolution Driver Expert Edition V1.00.09 9643k ZIP Raziel64's Voodoo4/5 D river for Win9x Fixed V5 6000 issues",
+    "file": "archives\\Raziel-Evolution_1.00.09_v45_w9x.zip",
+    "size": 9643196,
+    "sha256": "73ecb4fb6f048da1b28f707d8cb25cdf2f9c9b8fc5e3d8c1a6625efa8533fd56",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://3dfxarchive.com/downloads/Raziel-Evolution_1.01.16_v45_w9x.zip",
+    "index": "https://3dfxarchive.com/vsa100.htm",
+    "description": "06 Oct 2004 Raziel64 Evolution Driver Expert Edition V1.01.16 (Lite) 2214k ZIP Raziel64's Voodoo4/5 D river for Win9x, latest Version ! Fixed some issues (Installer, D3D), TemporalAA support enabled, Contains NO 3dfx Tools Source : www.evolutiondrivers.cjb.net",
+    "file": "archives\\Raziel-Evolution_1.01.16_v45_w9x.zip",
+    "size": 2267056,
+    "sha256": "3bddf795f1847ca89eb9af30cc7d9d1f57e86e8e6e1ceaf33bde106b42420b8e",
+    "status": "downloaded"
+  },
+  {
+    "url": "http://NuAngel.net/NuDrivers/NuDriver1.zip",
+    "index": "https://nuangel.net/NuDrivers/",
+    "description": "NuDriver1",
+    "status": "failed",
+    "error": "404 Client Error: Not Found for url: https://nuangel.net/NuDrivers/NuDriver1.zip"
+  },
+  {
+    "url": "http://NuAngel.net/NuDrivers/NuDriver2.0.zip",
+    "index": "https://nuangel.net/NuDrivers/",
+    "description": "NuDriver2.0",
+    "status": "failed",
+    "error": "404 Client Error: Not Found for url: https://nuangel.net/NuDrivers/NuDriver2.0.zip"
+  },
+  {
+    "url": "http://NuAngel.net/NuDrivers/nudriver3.zip",
+    "index": "https://nuangel.net/NuDrivers/",
+    "description": "NuDriver 3.0",
+    "status": "failed",
+    "error": "404 Client Error: Not Found for url: https://nuangel.net/NuDrivers/nudriver3.zip"
+  },
+  {
+    "url": "http://NuAngel.net/NuDrivers/NuDriver4.zip",
+    "index": "https://nuangel.net/NuDrivers/",
+    "description": "NuDriver 4",
+    "status": "failed",
+    "error": "404 Client Error: Not Found for url: https://nuangel.net/NuDrivers/NuDriver4.zip"
+  },
+  {
+    "url": "http://NuAngel.net/NuDrivers/NuDriver5.zip",
+    "index": "https://nuangel.net/NuDrivers/",
+    "description": "NuDriver5",
+    "file": "archives\\NuDriver5.zip",
+    "size": 2227331,
+    "sha256": "9379a6c2afa0149ad7fd2629d8e5d28cc5028950331ef9dbc3a916f4979c5f16",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://github.com/NejcDolicanin/3dfx_Wide_driver_98/releases/download/v1.6/3dfx.Wide.driver.v1.6.zip",
+    "file": "archives\\3dfx.Wide.driver.v1.6.zip",
+    "size": 13081864,
+    "sha256": "5c757517d3f7ac94985bd5acebe5c54726286c8d4adf60459feb30d27ede2030",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://github.com/NejcDolicanin/3dfx_Wide_driver_98/releases/download/v1.5/3dfx.Wide.driver.v1.5.zip",
+    "file": "archives\\3dfx.Wide.driver.v1.5.zip",
+    "size": 11142335,
+    "sha256": "886dd5a84e3684549dc296a4a2565d692c9c55b8f86e91b1ffbc2abe58c9ab57",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://github.com/NejcDolicanin/3dfx_Wide_driver_98/releases/download/v1.4/3dfx.Wide.driver.v1.4.zip",
+    "file": "archives\\3dfx.Wide.driver.v1.4.zip",
+    "size": 9484717,
+    "sha256": "bffd3a063e0a67e9e81c70fe63ee75b776fdec1b8e31ec3a446148e4fd5396f8",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://github.com/NejcDolicanin/3dfx_Wide_driver_98/releases/download/v1.3_1/3dfx.Wide.driver.v1.3.zip",
+    "file": "archives\\3dfx.Wide.driver.v1.3.zip",
+    "size": 9457075,
+    "sha256": "045aeabf6cf0a0f9dcde3aaa1f2c00fde26674337b9de6792e6b50e3924f89ae",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://github.com/NejcDolicanin/3dfx_Wide_driver_98/releases/download/v1.2/3dfx.Wide.driver.v1.2.zip",
+    "file": "archives\\3dfx.Wide.driver.v1.2.zip",
+    "size": 9373693,
+    "sha256": "56935f4d7e136e8906f0a3b52af575e46eb1be48c8e812de142286cd7390546e",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://github.com/NejcDolicanin/3dfx_Wide_driver_98/releases/download/v1.1/3dfx.Wide.driver.v1.1.zip",
+    "file": "archives\\3dfx.Wide.driver.v1.1.zip",
+    "size": 9962644,
+    "sha256": "00076cb9854499822826a66cc6cb670d9da7b4b56489928de98eb5ef75486ff3",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://www.vogonsdrivers.com/files/downloader.php?fileid=1238",
+    "file": "archives\\Voodoolizer_1.05.00_Win9x_Me.zip",
+    "sha256": "fc39131aef7338af07e35e57dc954759221c5d3dbb85a046cf4d940d98aaabe3"
+  }
+]
